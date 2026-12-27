@@ -1,0 +1,27 @@
+settings:
+  prefix: '&8[&bIV&8] &7'
+  collect-task-details: true
+  report-directory: reports
+  disable-protect-core: true
+  safe-disable: true
+monitor:
+  lag-threshold-mspt: 50.0
+  sample-history: 120
+security:
+  integrity-scan-on-start: true
+  audit-log: true
+storage:
+  type: sqlite
+  log-retention-days: 30
+  backup-on-shutdown: true
+  remote:
+    host: 127.0.0.1
+    port: 3306
+    database: ivplugincontrol
+    username: root
+    password: CHANGE-ME
+web:
+  enabled: true
+  bind-address: 127.0.0.1
+  port: 8765
+  token: CHANGE-ME-TO-A-LONG-RANDOM-SECRET

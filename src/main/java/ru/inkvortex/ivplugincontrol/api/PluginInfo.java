@@ -1,0 +1,3 @@
+package ru.inkvortex.ivplugincontrol.api;
+import java.util.*;import org.bukkit.plugin.Plugin;import ru.inkvortex.ivplugincontrol.IVPluginControl;
+public final class PluginInfo {private final Plugin plugin;private final int health;public PluginInfo(Plugin p,int h){plugin=p;health=h;}public String getName(){return plugin.getName();}public String getVersion(){return plugin.getDescription().getVersion();}public String getState(){return plugin.isEnabled()?"ENABLED":"DISABLED";}public int getHealthScore(){return health;}public List<String> getDependencies(){return Collections.unmodifiableList(plugin.getDescription().getDepend());}}

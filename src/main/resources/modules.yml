@@ -1,0 +1,16 @@
+modules:
+  registry: true
+  inspector: true
+  task-monitor: true
+  diagnostics: true
+  monitor: true
+  security: true
+  lifecycle-control: true
+  storage: true
+  api: true
+  web: true
+  profiler: false
+  backup: true
+  dependency-graph: true
+  event-trace: false
+  alert: false

@@ -1,0 +1,17 @@
+name: IV-PluginControl
+version: 1.1.0
+main: ru.inkvortex.ivplugincontrol.IVPluginControl
+author: InkVortexOff
+description: NetRunnerOS-inspired plugin monitoring, diagnostics and control
+api-version: '1.16'
+commands:
+  ivpc:
+    description: IV-PluginControl management interface
+    usage: /ivpc
+    aliases: [plugincontrol, ivcontrol]
+permissions:
+  ivpc.admin: {default: op}
+  ivpc.inspect: {default: op}
+  ivpc.monitor: {default: op}
+  ivpc.control: {default: op}
+  ivpc.diagnostics: {default: op}
